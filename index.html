@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIS Registration & Compliance Guyana | BizHubGY | BizHubGY</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0,0" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', system-ui, sans-serif; background: #F8F9FF; color: #1A1B22; overflow-x: hidden; }
+:root {
+  --primary: #2C4D90; --primary-light: #D9E2FF; --primary-dark: #001A41;
+  --surface: #F8F9FF; --surface3: #ECEEF4; --surface4: #E6E8EE;
+  --text: #1A1B22; --text2: #44464F; --text3: #74777F; --border: #E1E2E8;
+  --green: #059669; --green-light: #D1FAE5; --green-dark: #065F46;
+  --amber: #D97706; --amber-light: #FEF3C7; --amber-dark: #92400E;
+  --red: #DC2626; --red-light: #FEE2E2; --red-dark: #991B1B;
+}
+.icon { font-family: 'Material Symbols Outlined'; font-size: 22px; line-height: 1; }
+.icon-sm { font-family: 'Material Symbols Outlined'; font-size: 18px; line-height: 1; }
+.icon-xs { font-family: 'Material Symbols Outlined'; font-size: 14px; line-height: 1; }
+
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; max-width: 1100px; margin: 0 auto; }
+.nav .nav-cta { background: var(--primary); color: white; border: none; padding: 8px 20px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.2s ease; }
+.nav .nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }
+
+.container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+.hero { background: linear-gradient(135deg, var(--primary) 0%, #1a3a6a 100%); border-radius: 20px; padding: 56px 48px; color: white; position: relative; overflow: hidden; margin: 0 20px; }
+.hero::before { content: ''; position: absolute; top: -60%; right: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(255,255,255,0.07) 0%, transparent 70%); border-radius: 50%; }
+.hero .label { font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; opacity: 0.8; margin-bottom: 8px; }
+.hero h1 { font-size: 34px; font-weight: 700; line-height: 1.15; letter-spacing: -0.5px; max-width: 550px; }
+.hero p { font-size: 15px; opacity: 0.85; margin-top: 12px; line-height: 1.6; max-width: 480px; }
+.hero .cta-row { display: flex; gap: 12px; margin-top: 28px; align-items: center; }
+.hero .btn-primary { background: white; color: var(--primary); border: none; padding: 12px 32px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.2s ease; }
+.hero .btn-primary:hover { background: #f0f2ff; transform: translateY(-1px); }
+.hero .btn-secondary { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.4); padding: 12px 28px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.2s ease; }
+.hero .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.7); transform: translateY(-1px); }
+
+.trust-bar { display: flex; justify-content: center; gap: 48px; padding: 32px 20px; max-width: 900px; margin: 0 auto; flex-wrap: wrap; }
+.trust-bar .trust-item { text-align: center; min-width: 120px; }
+.trust-bar .trust-item .num { font-size: 28px; font-weight: 800; color: var(--primary); line-height: 1; }
+.trust-bar .trust-item .label { font-size: 12px; color: var(--text2); margin-top: 4px; font-weight: 500; }
+
+.section-title { font-size: 13px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; color: var(--text3); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--primary-light); }
+.section-block { margin-bottom: 56px; }
+
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.feature-card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 20px; display: flex; gap: 14px; }
+.feature-card .fc-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--primary-light); display: flex; align-items: center; justify-content: center; color: var(--primary); flex-shrink: 0; }
+.feature-card .fc-body { flex: 1; }
+.feature-card .fc-body h4 { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+.feature-card .fc-body p { font-size: 12px; color: var(--text2); line-height: 1.5; }
+
+.timeline-card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+.timeline-step { display: flex; gap: 14px; }
+.timeline-step .step-icon { display: flex; flex-direction: column; align-items: center; }
+.timeline-step .step-icon .dot { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 16px; flex-shrink: 0; }
+.timeline-step .step-icon .dot.blue { background: var(--primary); }
+.timeline-step .step-icon .dot.green { background: var(--green); }
+.timeline-step .step-icon .dot.amber { background: var(--amber); }
+.timeline-step .step-icon .dot.gray { background: var(--text3); }
+.timeline-step .step-icon .line { width: 2px; flex: 1; background: var(--border); min-height: 20px; }
+.timeline-step .step-body { padding-bottom: 20px; flex: 1; }
+.timeline-step .step-body .step-title { font-size: 14px; font-weight: 600; color: var(--text); }
+.timeline-step .step-body .step-desc { font-size: 12px; color: var(--text2); margin-top: 2px; line-height: 1.5; }
+.timeline-step:last-child .step-icon .line { display: none; }
+.timeline-step:last-child .step-body { padding-bottom: 0; }
+
+.pricing-card { background: linear-gradient(135deg, var(--primary-light), #e8edff); border: 2px solid var(--primary); border-radius: 20px; padding: 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.pricing-card .pc-badge { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; background: var(--primary); color: white; padding: 4px 12px; border-radius: 999px; display: inline-block; margin-bottom: 8px; }
+.pricing-card .pc-info h3 { font-size: 22px; font-weight: 700; color: var(--text); }
+.pricing-card .pc-info p { font-size: 13px; color: var(--text2); line-height: 1.5; max-width: 380px; }
+.pricing-card .pc-info .pc-features { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.pricing-card .pc-info .pc-features span { font-size: 12px; color: var(--text2); display: flex; align-items: center; gap: 4px; }
+.pricing-card .pc-info .pc-features span .check { font-family: 'Material Symbols Outlined'; font-size: 14px; color: var(--green); }
+.pricing-card .pc-price { text-align: right; }
+.pricing-card .pc-price .amount { font-size: 34px; font-weight: 800; color: var(--text); line-height: 1; }
+.pricing-card .pc-price .period { font-size: 12px; color: var(--text2); }
+.pricing-card .pc-price button { margin-top: 10px; background: var(--primary); color: white; border: none; padding: 10px 28px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.2s ease; }
+.pricing-card .pc-price button:hover { background: var(--primary-dark); transform: translateY(-1px); }
+
+.testimonial { background: white; border: 1px solid var(--border); border-radius: 20px; padding: 28px; }
+.testimonial .quote-text { font-size: 16px; font-weight: 500; color: var(--text); line-height: 1.5; letter-spacing: -0.2px; }
+.testimonial .author { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+.testimonial .author .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--primary-light); display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 15px; font-weight: 600; }
+.testimonial .author .name { font-size: 13px; font-weight: 600; color: var(--text); }
+.testimonial .author .role { font-size: 11px; color: var(--text3); }
+
+.faq-list { display: flex; flex-direction: column; gap: 8px; }
+.faq-item { background: white; border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; }
+.faq-item summary { font-size: 14px; font-weight: 600; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary .faq-arrow { font-family: 'Material Symbols Outlined'; font-size: 18px; color: var(--text3); transition: transform 0.2s; }
+.faq-item[open] summary .faq-arrow { transform: rotate(180deg); }
+.faq-item .faq-answer { font-size: 13px; color: var(--text2); line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+
+.cta-banner { background: linear-gradient(135deg, var(--primary) 0%, #1a3a6a 100%); border-radius: 20px; padding: 40px; text-align: center; color: white; }
+.cta-banner h2 { font-size: 26px; font-weight: 700; letter-spacing: -0.3px; }
+.cta-banner p { font-size: 14px; opacity: 0.85; margin-top: 8px; line-height: 1.5; max-width: 500px; margin-left: auto; margin-right: auto; }
+.cta-banner button { margin-top: 20px; background: white; color: var(--primary); border: none; padding: 12px 36px; border-radius: 999px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.2s ease; }
+.cta-banner button:hover { background: #f0f2ff; transform: translateY(-1px); }
+
+.footer { text-align: center; padding: 32px 20px 24px; font-size: 12px; color: var(--text3); line-height: 1.6; }
+.footer a { color: var(--primary); text-decoration: none; font-weight: 500; }
+.footer a:hover { text-decoration: underline; }
+
+@media (max-width: 768px) {
+  .hero { padding: 40px 28px; margin: 0 12px; }
+  .hero h1 { font-size: 26px; }
+  .hero .cta-row { flex-direction: column; align-items: stretch; }
+  .hero .cta-row button { width: 100%; text-align: center; }
+  .trust-bar { gap: 24px; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .pricing-card { flex-direction: column; text-align: center; padding: 24px; }
+  .pricing-card .pc-price { text-align: center; width: 100%; }
+  .pricing-card .pc-price button { width: 100%; }
+  .pricing-card .pc-info .pc-features { justify-content: center; }
+  .cta-banner { padding: 32px 24px; }
+  .cta-banner h2 { font-size: 22px; }
+}
+@media (max-width: 480px) {
+  .hero { padding: 28px 20px; border-radius: 16px; margin: 0 8px; }
+  .hero h1 { font-size: 22px; }
+  .hero p { font-size: 13px; }
+  .container { padding: 0 12px; }
+  .trust-bar .trust-item .num { font-size: 22px; }
+  .pricing-card { padding: 20px; }
+  .pricing-card .pc-price .amount { font-size: 28px; }
+  .testimonial { padding: 20px; }
+  .testimonial .quote-text { font-size: 14px; }
+  .cta-banner { padding: 28px 20px; }
+  .cta-banner h2 { font-size: 20px; }
+  .faq-item { padding: 14px 16px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" style="text-decoration: none; display: flex; align-items: center; gap: 12px;">
+    <img src="logo.png" alt="BizHubGY" style="height: 80px; width: auto;">
+  </a>
+  <button class="nav-cta">Get started →</button>
+</nav>
+
+<section class="hero">
+  <div class="label">🇬🇾 National Insurance Scheme</div>
+  <h1>Get your NIS registration done.<br>Stay compliant, stay protected.</h1>
+  <p>NIS registration for you and your employees — plus ongoing contribution tracking, compliance certificates, and renewal reminders. We handle the paperwork so you can run your business.</p>
+  <div class="cta-row">
+    <button class="btn-primary">Get started →</button>
+    <button class="btn-secondary">Learn more</button>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="trust-item">
+    <div class="num">5+ Years</div>
+    <div class="label">NIS compliance experience</div>
+  </div>
+  <div class="trust-item">
+    <div class="num">100%</div>
+    <div class="label">Successful registrations</div>
+  </div>
+  <div class="trust-item">
+    <div class="num">48h</div>
+    <div class="label">Average turnaround time</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section-block">
+    <div class="section-title">What's Included</div>
+    <div class="feature-grid">
+            <div class="feature-card">
+        <div class="fc-icon"><span class="icon">badge</span></div>
+        <div class="fc-body">
+          <h4>NIS Registration</h4>
+          <p>Employer and employee registration with the National Insurance Scheme. We handle all forms and submissions.</p>
+        </div>
+      </div>      <div class="feature-card">
+        <div class="fc-icon"><span class="icon">receipt_long</span></div>
+        <div class="fc-body">
+          <h4>Contribution Management</h4>
+          <p>Track employee contributions, calculate due amounts, and stay on top of payment schedules with automated reminders.</p>
+        </div>
+      </div>      <div class="feature-card">
+        <div class="fc-icon"><span class="icon">verified</span></div>
+        <div class="fc-body">
+          <h4>Compliance Certificate</h4>
+          <p>Obtain and renew your NIS Compliance Certificate — required for most government procurement and licensing applications.</p>
+        </div>
+      </div>      <div class="feature-card">
+        <div class="fc-icon"><span class="icon">payments</span></div>
+        <div class="fc-body">
+          <h4>Wage Bill Calculator</h4>
+          <p>Calculate your NIS contribution based on current wage bill, employee count, and contribution rates — no guesswork.</p>
+        </div>
+      </div>      <div class="feature-card">
+        <div class="fc-icon"><span class="icon">notifications</span></div>
+        <div class="fc-body">
+          <h4>Payment Reminders</h4>
+          <p>Automated alerts when contributions are due — 14, 7, and 1 day before each deadline. Never pay late again.</p>
+        </div>
+      </div>      <div class="feature-card">
+        <div class="fc-icon"><span class="icon">description</span></div>
+        <div class="fc-body">
+          <h4>Document Vault</h4>
+          <p>Store your NIS certificates, contribution receipts, and compliance documents in your secure BizHubGY Vault.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-title">How It Works</div>
+    <div class="timeline-card">
+            <div class="timeline-step">
+        <div class="step-icon">
+          <div class="dot blue"><span class="icon-xs">assignment</span></div>
+          <div class="line"></div>
+        </div>
+        <div class="step-body">
+          <div class="step-title">Tell us about your business</div>
+          <div class="step-desc">Provide your business details, employee count, and current NIS status. Our team assesses what's needed for full compliance.</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-icon">
+          <div class="dot amber"><span class="icon-xs">description</span></div>
+          <div class="line"></div>
+        </div>
+        <div class="step-body">
+          <div class="step-title">We prepare the NIS paperwork</div>
+          <div class="step-desc">We complete all NIS registration forms and supporting documents. Verified for accuracy by our compliance team before submission.</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-icon">
+          <div class="dot amber"><span class="icon-xs">send</span></div>
+          <div class="line"></div>
+        </div>
+        <div class="step-body">
+          <div class="step-title">We file with NIS</div>
+          <div class="step-desc">Applications submitted to NIS electronically. We track progress and follow up on any document requests.</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-icon">
+          <div class="dot green"><span class="icon-xs">check_circle</span></div>
+          
+        </div>
+        <div class="step-body">
+          <div class="step-title">Certificates delivered to your Vault</div>
+          <div class="step-desc">NIS registration confirmation and Compliance Certificate delivered to your secure Vault. Renewal reminders set automatically.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-title">Simple Pricing</div>
+    <div class="pricing-card">
+      <div class="pc-info">
+        <div class="pc-badge">Most popular</div>
+        <h3>Business Pro Plan</h3>
+        <p>Full NIS registration, compliance tracking, contribution management, and priority support.</p>
+        <div class="pc-features">
+          <span><span class="check">check</span> NIS registration & compliance</span>
+          <span><span class="check">check</span> Contribution tracking</span>
+          <span><span class="check">check</span> Document vault</span>
+          <span><span class="check">check</span> Compliance reminders</span>
+          <span><span class="check">check</span> Priority support</span>
+        </div>
+      </div>
+      <div class="pc-price">
+        <div class="amount">$75</div>
+        <div class="period">/month · GYD 16,500</div>
+        <button>Start today →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-title">Trusted by Guyanese SMEs</div>
+    <div class="testimonial">
+      <div class="quote-text">"I was dreading the NIS registration process — forms, trips to Georgetown, long queues. BizHubGY handled everything online. My certificate was in my Vault in 3 days."</div>
+      <div class="author">
+        <div class="avatar">MC</div>
+        <div>
+          <div class="name">Mark Crandon</div>
+          <div class="role">Owner, Crandon Hardware · New Amsterdam</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-title">Frequently Asked Questions</div>
+    <div class="faq-list">
+            <details class="faq-item">
+        <summary>What is NIS? <span class="faq-arrow">expand_more</span></summary>
+        <div class="faq-answer">The National Insurance Scheme (NIS) is Guyana's social security programme. It provides benefits including old-age pension, sickness benefit, maternity benefit, and injury benefit for registered employees and employers.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Who needs NIS registration? <span class="faq-arrow">expand_more</span></summary>
+        <div class="faq-answer">Every employer in Guyana with one or more employees MUST register for NIS. Sole proprietors and self-employed individuals can also register voluntarily to access benefits.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How long does NIS registration take? <span class="faq-arrow">expand_more</span></summary>
+        <div class="faq-answer">Initial employer registration typically takes 3–5 business days. Compliance certificates are processed within 5–7 business days after registration.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What are NIS contribution rates? <span class="faq-arrow">expand_more</span></summary>
+        <div class="faq-answer">The current rate is 14% of insurable wages — split between employer (7.6%) and employee (6.4%). We help you calculate exact amounts for your payroll.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What happens if I don't register for NIS? <span class="faq-arrow">expand_more</span></summary>
+        <div class="faq-answer">Employers who fail to register face penalties, interest on late contributions, and may be barred from government contracting. Most tenders require a valid NIS Compliance Certificate.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Can BizHubGY help with late contributions? <span class="faq-arrow">expand_more</span></summary>
+        <div class="faq-answer">Yes. We can help you file overdue contributions, calculate penalties, and set up payment arrangements with NIS to bring your account current.</div>
+      </details>
+
+    </div>
+  </div>
+
+</div>
+
+<section class="cta-banner" style="max-width: 900px; margin: 0 auto 40px;">
+  <h2>Ready to get NIS compliant?</h2>
+  <p>Join hundreds of Guyanese businesses who trust BizHubGY for their NIS registration and compliance needs.</p>
+  <button>Get started →</button>
+</section>
+
+<div class="footer">
+  <p>BizHubGY — A GK Global Solutionz LLC product</p>
+  <p style="margin-top: 4px;">New Jersey · Georgetown · <a href="https://bizhubgy.com">bizhubgy.com</a></p>
+</div>
+
+</body>
+</html>
